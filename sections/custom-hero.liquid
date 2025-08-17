@@ -1,0 +1,127 @@
+<div class="banner-section">
+  {% render 'custom-hero-images', section: section, position: 'top' %}
+
+  <div class="banner-container">
+    <div class="banner-text">
+      <h2>{{ section.settings.heading }}</h2>
+      <p class="subtext_1">{{ section.settings.subtext_1 }}</p>
+      <p class="subtext_2">{{ section.settings.subtext_2 }}</p>
+
+      <div class="banner-button">
+        {% if section.settings.button_label != blank and section.settings.button_link != blank %}
+          {% render 'button',
+            label: section.settings.button_label,
+            link: section.settings.button_link,
+            background_color: section.settings.button_background_color,
+            text_color: section.settings.button_text_color,
+            hover_background_color: section.settings.button_hover_background_color,
+            hover_text_color: section.settings.button_hover_text_color,
+            open_in_new_tab: false
+          %}
+        {% endif %}
+      </div>
+    </div>
+
+    {% render 'custom-hero-images', section: section, position: 'right' %}
+  </div>
+</div>
+
+{% render 'custom-hero-tagline', section: section %}
+{% render 'custom-hero-style', section: section %}
+
+{% schema %}
+{
+  "name": "Custom Hero Banner",
+  "tag": "section",
+  "class": "banner-section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image_1",
+      "label": "Image Above Text"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_2",
+      "label": "Image to the Right"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The Gift Guide"
+    },
+    {
+      "type": "textarea",
+      "id": "subtext_1",
+      "label": "Subtext 1",
+      "default": "Discover Joy: Your Ultimate Holiday Gift Destination."
+    },
+    {
+      "type": "textarea",
+      "id": "subtext_2",
+      "label": "Subtext 2",
+      "default": "Explore our curated selection and find the perfect gifts to delight your loved ones this holiday season."
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button Text",
+      "default": "Shop Now"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_background_color",
+      "label": "Button Background Color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_background_color",
+      "label": "Button Hover Background Color",
+      "default": "#FFF544"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_text_color",
+      "label": "Button Hover Text Color",
+      "default": "#000000"
+    },
+    {
+      "type": "text",
+      "id": "tagline_text_desktop",
+      "label": "Tagline (Desktop)",
+      "default": "SUSTAINABLE, ETHICALLY MADE CLOTHES IN SIZES XXS TO 6XL"
+    },
+    {
+      "type": "text",
+      "id": "tagline_text_mobile",
+      "label": "Tagline (Mobile)",
+      "default": "SUSTAINABLE, ETHICALLY MADE ACTIVEWEAR"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Hero Banner",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

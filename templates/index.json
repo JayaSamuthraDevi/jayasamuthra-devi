@@ -1,0 +1,35 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero_jVaWmY": {
+      "type": "custom-hero",
+      "settings": {
+        "heading": "The Gift Guide",
+        "button_label": "Shop Now",
+        "button_link": "#",
+        "background_color": "#ffffff"
+      }
+    },
+    "product_list_fa6P9H": {
+    "type": "custom-product-list",
+    "settings": {
+      "collection": "all",
+      "products_limit": 6,
+      "section_heading": "Tisso Vison in the Wild"
+    }
+    }
+
+  },
+  "order": [
+    "hero_jVaWmY",
+    "product_list_fa6P9H"
+  ]
+}

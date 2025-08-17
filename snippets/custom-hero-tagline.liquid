@@ -1,0 +1,10 @@
+{% if section.settings.tagline_text_desktop != blank or section.settings.tagline_text_mobile != blank %}
+  <div class="hero-tagline">
+    {% if section.settings.tagline_text_desktop != blank %}
+      <p class="tagline-desktop">{{ section.settings.tagline_text_desktop }}</p>
+    {% endif %}
+    {% if section.settings.tagline_text_mobile != blank %}
+      <p class="tagline-mobile">{{ section.settings.tagline_text_mobile }}</p>
+    {% endif %}
+  </div>
+{% endif %}

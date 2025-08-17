@@ -1,0 +1,28 @@
+{% assign image = section.settings.image_1 %}
+{% assign fallback = 'background-img-1.svg' %}
+{% assign class = 'banner-image-above' %}
+
+{% if position == 'right' %}
+  {% assign image = section.settings.image_2 %}
+  {% assign class = 'banner-image-right' %}
+{% endif %}
+
+<div class="{{ class }}">
+  {% if image %}
+    <img
+      src="{{ image | image_url: width: 600 }}"
+      alt="{{ image.alt | escape }}"
+      width="100%"
+      height="400px"
+      loading="lazy"
+    >
+  {% else %}
+    <img
+      src="{{ fallback | asset_url }}"
+      alt="Default background image"
+      width="100%"
+      height="400px"
+      loading="lazy"
+    >
+  {% endif %}
+</div>
